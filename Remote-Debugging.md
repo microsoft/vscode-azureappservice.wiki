@@ -1,7 +1,7 @@
-Connect the Visual Studio Code debugger to your apps running on Azure App Service on Linux. The debugger works the same as when it's connected to a local Node.js process - including the use of Breakpoints and Logpints.
+Connect the Visual Studio Code debugger to your apps running on Azure App Service on Linux. The debugger works the same as when it's connected to a local Node.js process - including the use of Breakpoints and Logpoints.
 
 ## Supported runtimes
-For now only Node.js apps on Linux are supported.
+Currently, only Node.js apps on Linux are supported.
 
 ## Enable Remote Debugging
 This feature is still in development and requires a setting be updated to expose the functionality. To turn it on, open settings and search for "remote debugging". Find "App Service: Enable Remote Debugging and check the box to turn it on.
