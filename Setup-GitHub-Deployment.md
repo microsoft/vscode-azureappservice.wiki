@@ -1,7 +1,7 @@
 Configure App Service to automatically deploy your GitHub repository when changes are pushed. With this setup, you can also rollback to previous commits if something goes wrong.
 
 1. Create a new app in App Service
-    > Click the "+" icon in the explorer to create a new app without deploying your current workspace
+    > **TIP:** Click the "+" icon in the explorer to create a new app without deploying your current workspace
 2. In the Azure App Service explorer, expand the app then expand **Deployments**
 3. Click **Connect to a GitHub repository...**
 4. Authorize Azure to access your GitHub organization by clicking **Go to Portal** in the notification
