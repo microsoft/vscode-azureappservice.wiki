@@ -27,7 +27,7 @@ Zip deployment is the default deployment mechanism. In this flow, a zip archive 
   * Uses a glob pattern to define which files to be excluded from the deployment. The default value is [] which doesn’t exclude any files/folders.
 
 * For example, you might want to exclude the 'node_modules' folder from the deployment to speed up the Zip file creation and uploading. In this case, you will need the following setting:
-  * `"appService.zipIgnorePattern: ['node_modules{,/**}']"`
+  * `"appService.zipIgnorePattern": ["node_modules{,/**}"]`
   * And in order to have the web app run the proper deployment command to install the npm packages, you need to have the following Application Setting on your site or in a '.deployment' file at the root of your repo:
     * `SCM_DO_BUILD_DURING_DEPLOYMENT=true`
 
