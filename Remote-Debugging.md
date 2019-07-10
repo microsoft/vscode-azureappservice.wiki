@@ -3,13 +3,6 @@ Connect the Visual Studio Code debugger to your apps running on Azure App Servic
 ## Supported runtimes
 Currently, only Node.js >=8.11 on Linux is supported.
 
-## Enable Remote Debugging
-This feature is still in development and requires a setting be updated to expose the functionality. To turn it on, open settings and search for "remote debugging". Find "App Service: Enable Remote Debugging and check the box to turn it on.
-
-![Enable remote debugging](https://user-images.githubusercontent.com/1186948/50986681-4ecd5f00-14bc-11e9-9a54-4eb4b3f72199.png)
-
-Once enabled, your Node.js apps that are deploy to Linux will have a context menu to "Start Remote Debugging."
-
 ## Starting a remote debugging session
 Once your app is deployed, right-click the app in the App Service explorer and select "Start Remote Debugging." This process requires that the app be restarted with the debugger enabled - you'll be prompted to confirm the restart.
 
