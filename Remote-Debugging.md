@@ -3,6 +3,8 @@ Connect the Visual Studio Code debugger to your apps running on Azure App Servic
 ## Supported runtimes
 Currently, only Node.js >=8.11 on Linux is supported.
 
+Python support is currently experimental and can be enabled with the use of the `appService.enablePythonRemoteDebugging` setting.
+
 ## Starting a remote debugging session
 Once your app is deployed, right-click the app in the App Service explorer and select "Start Remote Debugging." This process requires that the app be restarted with the debugger enabled - you'll be prompted to confirm the restart.
 
