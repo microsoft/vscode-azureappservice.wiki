@@ -3,7 +3,7 @@ Azure App Service is the Platform as a Service (PaaS) offering from Azure that l
 
 ## How App Service works
 
-There are two unique pieces of Azure that make App Service work differently from other PaaS providers. The first is **Resource Groups**, which are logical groupings of Azure resources. The second is the **App Service Plan**, which define the infrastructure where you application instances are deployed.
+There are two unique pieces of Azure that make App Service work differently from other PaaS providers. The first is **Resource Groups**, which are logical groupings of Azure resources. The second is the **App Service Plan**, which define the infrastructure where your application instances are deployed.
 
 ### App Service Plans
 
